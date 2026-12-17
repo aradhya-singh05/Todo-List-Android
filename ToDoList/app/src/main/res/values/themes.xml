@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Base application theme -->
+    <style name="Base.Theme.ToDoList" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="colorPrimary">@color/themeMidnightAccent</item>
+        <item name="colorSecondary">@color/themeMidnightSecondaryAccent</item>
+    </style>
+
+    <!-- Main application theme -->
+    <style name="Theme.ToDoList" parent="Base.Theme.ToDoList" />
+
+    <!-- Light theme variant -->
+    <style name="Theme.ToDoList.Light" parent="Theme.Material3.Light.NoActionBar">
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="colorPrimary">@color/themeSandstoneAccent</item>
+        <item name="colorSecondary">@color/themeMintAccent</item>
+    </style>
+
+    <!-- Dark theme variant -->
+    <style name="Theme.ToDoList.Dark" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="colorPrimary">@color/themeMidnightAccent</item>
+        <item name="colorSecondary">@color/themeMidnightSecondaryAccent</item>
+    </style>
+
+</resources>

@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">टू-डू लिस्ट</string>
+
+    <string name="choose_option">विकल्प चुनें</string>
+    <string name="scan_camera">कैमरे से स्कैन करें</string>
+    <string name="scan_gallery">गैलरी से चुनें</string>
+    <string name="no_text_found">इमेज में कोई टेक्स्ट नहीं मिला</string>
+    <string name="items_found">%1$d आइटम मिले</string>
+    <string name="add_all_separately">सभी अलग-अलग जोड़ें</string>
+    <string name="keep_in_one_box">एक ही बॉक्स में रखें</string>
+
+    <string name="sheet_options_title">विकल्प</string>
+    <string name="sheet_export_json">बैकअप एक्सपोर्ट करें (JSON)</string>
+    <string name="sheet_import_json">बैकअप इम्पोर्ट करें (JSON)</string>
+    <string name="sheet_clear_completed">पूरे हुए टास्क हटाएं</string>
+    <string name="sheet_sort_tasks">टास्क क्रम से लगाएं</string>
+    <string name="sheet_share_tasks">टास्क शेयर करें</string>
+    <string name="sheet_smart_split">स्मार्ट स्प्लिट / क्लीन</string>
+    <string name="sheet_ai_assistant">AI असिस्टेंट</string>
+    <string name="sheet_change_theme">थीम बदलें</string>
+    <string name="sheet_change_language">भाषा (English / हिंदी)</string>
+
+    <string name="dialog_edit_task_title">टास्क संपादित करें</string>
+    <string name="dialog_delete_selected_title">चयनित हटाएं</string>
+    <string name="dialog_delete_selected_msg">%1$d चयनित टास्क हटाएं?</string>
+    <string name="btn_save">सहेजें</string>
+    <string name="btn_cancel">रद्द करें</string>
+    <string name="btn_yes">हाँ</string>
+    <string name="btn_no">नहीं</string>
+    <string name="btn_send">भेजें</string>
+    <string name="btn_close">बंद करें</string>
+    <string name="btn_mic">माइक</string>
+    <string name="btn_clear_history">हिस्ट्री मिटाएं</string>
+    <string name="btn_study_guide">स्टडी गाइड</string>
+    <string name="btn_auto_categorize">ऑटो कैटेगरी</string>
+    <string name="btn_history">हिस्ट्री</string>
+    <string name="btn_support">सपोर्ट</string>
+
+    <string name="assistant_title">टास्क साथी (%1$s)</string>
+    <string name="assistant_hint">हिंदी / इंग्लिश / हिंग्लिश में पूछें या माइक दबाएं...</string>
+    <string name="assistant_voice_prompt">हिंदी, इंग्लिश या हिंग्लिश में बोलें...</string>
+    <string name="assistant_free_quota">आज बची हुई फ़्री चैट: %1$d/2</string>
+    <string name="assistant_unlocked_plan">प्लान: अनलॉक (टेस्ट)</string>
+    <string name="quota_dialog_title">दैनिक फ़्री सीमा पूरी (2/2)</string>
+    <string name="quota_dialog_msg">आज की 2 फ़्री AI चैट पूरी हो चुकी हैं। आगे टेस्ट करने के लिए अनलॉक (टेस्ट) दबाएं।</string>
+    <string name="quota_unlock_test">अनलॉक (टेस्ट)</string>
+
+    <string name="theme_dialog_title">ऐप थीम चुनें</string>
+    <string name="language_dialog_title">ऐप भाषा / App Language</string>
+    <string name="lang_english">English</string>
+    <string name="lang_hindi">हिंदी (Hindi)</string>
+
+    <string name="todo">टू-डू</string>
+    <string name="delete_select">चयनित हटाएं</string>
+    <string name="select_all">सभी चुनें</string>
+    <string name="add_task">टास्क जोड़ें</string>
+</resources>

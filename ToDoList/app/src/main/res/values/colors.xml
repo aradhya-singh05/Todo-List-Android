@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="primary">#2E0771</color>
+    <color name="primaryDark">#09185D</color>
+    <color name="primaryLight">#94E7F6</color>
+    <color name="secondary">#0F83B6</color>
+
+    <!-- Soft Pastel Theme (Default) -->
+    <color name="bgWarmCream">#FAF6F0</color>
+    <color name="cardWhite">#FFFFFF</color>
+    <color name="cardStroke">#E8E0D5</color>
+    <color name="accentTerracotta">#E08A73</color>
+    <color name="accentTerracottaLight">#F9E5DF</color>
+
+    <!-- Sandstone (Warm Cream base tokens) -->
+    <color name="themeSandstoneBg">#FAF4EE</color>
+    <color name="themeSandstoneSurface">#FFFFFF</color>
+    <color name="themeSandstoneText">#262320</color>
+    <color name="themeSandstoneMuted">#7A7269</color>
+    <color name="themeSandstoneAccent">#D97757</color>
+
+    <!-- Category Pastel Cards -->
+    <color name="catWorkBg">#FCE8E2</color>
+    <color name="catPersonalBg">#E3F1E5</color>
+    <color name="catGroceriesBg">#FDF0D5</color>
+    <color name="catStudyBg">#ECE6F8</color>
+
+    <!-- Text Colors -->
+    <color name="textDark">#262320</color>
+    <color name="textMuted">#7A7269</color>
+
+    <!-- Minimal Light & Sleek Dark Theme Tokens -->
+    <color name="bgMinimalLight">#F6F7F9</color>
+    <color name="accentMinimalBlue">#4A6CF7</color>
+    <color name="bgDarkMain">#121417</color>
+    <color name="cardDarkSurface">#1E2228</color>
+    <color name="strokeDark">#2E343D</color>
+    <color name="textLightPrimary">#F2F4F7</color>
+
+    <!-- 4. Midnight Indigo (Dark) -->
+    <color name="themeMidnightBg">#0D131F</color>
+    <color name="themeMidnightSurface">#161F30</color>
+    <color name="themeMidnightCardElevated">#1E293D</color>
+    <color name="themeMidnightText">#F1F5F9</color>
+    <color name="themeMidnightMuted">#94A3B8</color>
+    <color name="themeMidnightAccent">#FF6B6B</color>
+    <color name="themeMidnightSecondaryAccent">#2DD4BF</color>
+
+    <!-- 5. Velvet Plum (Dark) -->
+    <color name="themePlumBg">#160F1D</color>
+    <color name="themePlumSurface">#22182C</color>
+    <color name="themePlumCardElevated">#2D203A</color>
+    <color name="themePlumText">#F8F4FC</color>
+    <color name="themePlumMuted">#B8A8C8</color>
+    <color name="themePlumAccent">#F4978E</color>
+    <color name="themePlumSecondaryAccent">#FBBF24</color>
+
+    <!-- Mint Calm -->
+    <color name="themeMintBg">#EFF7F4</color>
+    <color name="themeMintSurface">#FFFFFF</color>
+    <color name="themeMintText">#102A22</color>
+    <color name="themeMintMuted">#4F6D63</color>
+    <color name="themeMintAccent">#2E8B6E</color>
+
+    <!-- Lavender Study -->
+    <color name="themeLavenderBg">#F4F1FA</color>
+    <color name="themeLavenderSurface">#FFFFFF</color>
+    <color name="themeLavenderText">#1E1733</color>
+    <color name="themeLavenderMuted">#5C527A</color>
+    <color name="themeLavenderAccent">#6C5CE7</color>
+</resources>

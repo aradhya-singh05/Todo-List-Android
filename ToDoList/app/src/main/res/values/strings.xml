@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">To Do List</string>
+
+    <string name="choose_option">Choose Option</string>
+    <string name="scan_camera">Scan with Camera</string>
+    <string name="scan_gallery">Pick from Gallery</string>
+    <string name="no_text_found">No text found in image</string>
+    <string name="items_found">%1$d items found</string>
+    <string name="add_all_separately">Add All Separately</string>
+    <string name="keep_in_one_box">Keep in One Box</string>
+
+    <string name="sheet_options_title">Options</string>
+    <string name="sheet_export_json">Export Backup (JSON)</string>
+    <string name="sheet_import_json">Import Backup (JSON)</string>
+    <string name="sheet_clear_completed">Clear Completed Tasks</string>
+    <string name="sheet_sort_tasks">Sort Tasks</string>
+    <string name="sheet_share_tasks">Share Tasks</string>
+    <string name="sheet_smart_split">Smart Split / Clean</string>
+    <string name="sheet_ai_assistant">AI Assistant</string>
+    <string name="sheet_change_theme">Change Theme</string>
+    <string name="sheet_change_language">Language (English / हिंदी)</string>
+
+    <string name="dialog_edit_task_title">Edit Task</string>
+    <string name="dialog_delete_selected_title">Delete Selected</string>
+    <string name="dialog_delete_selected_msg">Delete %1$d selected task(s)?</string>
+    <string name="btn_save">Save</string>
+    <string name="btn_cancel">Cancel</string>
+    <string name="btn_yes">Yes</string>
+    <string name="btn_no">No</string>
+    <string name="btn_send">Send</string>
+    <string name="btn_close">Close</string>
+    <string name="btn_mic">Mic</string>
+    <string name="btn_clear_history">Clear History</string>
+    <string name="btn_study_guide">Study Guide</string>
+    <string name="btn_auto_categorize">Auto Categorize</string>
+    <string name="btn_history">History</string>
+    <string name="btn_support">Support</string>
+
+    <string name="assistant_title">Task Companion (%1$s)</string>
+    <string name="assistant_hint">Ask in Hindi / English / Hinglish or tap Mic...</string>
+    <string name="assistant_voice_prompt">Speak in Hindi, English, or Hinglish...</string>
+    <string name="assistant_free_quota">Free chats left today: %1$d/2</string>
+    <string name="assistant_unlocked_plan">Plan: Unlocked (Test)</string>
+    <string name="quota_dialog_title">Daily Free Limit Reached (2/2)</string>
+    <string name="quota_dialog_msg">Today\'s 2 free AI chats are used. Tap Unlock (Test) to test further chats.</string>
+    <string name="quota_unlock_test">Unlock (Test)</string>
+
+    <string name="theme_dialog_title">Choose App Theme</string>
+    <string name="language_dialog_title">App Language / भाषा</string>
+    <string name="lang_english">English</string>
+    <string name="lang_hindi">हिंदी (Hindi)</string>
+
+    <string name="todo">To-Do</string>
+    <string name="delete_select">Delete Selected</string>
+    <string name="select_all">Select All</string>
+    <string name="add_task">Add Task</string>
+</resources>

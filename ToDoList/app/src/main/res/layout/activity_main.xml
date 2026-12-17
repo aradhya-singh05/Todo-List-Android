@@ -1,0 +1,172 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bgWarmCream"
+    android:fitsSystemWindows="true"
+    android:forceDarkAllowed="false"
+    tools:context=".MainActivity"
+    tools:targetApi="q">
+
+    <!-- Top Header Bar -->
+    <RelativeLayout
+        android:id="@+id/topHeaderLayout"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:paddingHorizontal="12dp">
+
+        <ImageButton
+            android:id="@+id/btnCalendar"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:layout_alignParentStart="true"
+            android:layout_centerVertical="true"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:contentDescription="Select Date"
+            android:src="@drawable/ic_calendar_24" />
+
+        <TextView
+            android:id="@+id/tvTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_centerInParent="true"
+            android:maxLines="1"
+            android:text="@string/todo"
+            android:textColor="@color/textDark"
+            android:textSize="22sp"
+            android:textStyle="bold" />
+
+        <ImageButton
+            android:id="@+id/btnMoreMenu"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:layout_alignParentEnd="true"
+            android:layout_centerVertical="true"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:contentDescription="More Options"
+            android:src="@drawable/ic_more_vert_24" />
+
+        <ImageButton
+            android:id="@+id/btnDeleteSelected"
+            android:layout_width="38dp"
+            android:layout_height="40dp"
+            android:layout_alignParentEnd="true"
+            android:layout_centerVertical="true"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:contentDescription="@string/delete_select"
+            android:src="@android:drawable/ic_menu_delete"
+            android:visibility="gone"
+            app:tint="@color/textDark" />
+
+        <ImageButton
+            android:id="@+id/btnSelectAll"
+            android:layout_width="38dp"
+            android:layout_height="40dp"
+            android:layout_centerVertical="true"
+            android:layout_toStartOf="@id/btnDeleteSelected"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:contentDescription="@string/select_all"
+            android:src="@drawable/outline_check_box_24"
+            android:visibility="gone"
+            app:tint="@color/textDark" />
+    </RelativeLayout>
+
+    <!-- Horizontal Date Strip -->
+    <HorizontalScrollView
+        android:id="@+id/dateStripScroll"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/topHeaderLayout"
+        android:clipToPadding="false"
+        android:paddingHorizontal="16dp"
+        android:paddingVertical="6dp"
+        android:scrollbars="none">
+
+        <LinearLayout
+            android:id="@+id/dateStripContainer"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal" />
+    </HorizontalScrollView>
+
+    <ListView
+        android:id="@+id/listView"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_above="@id/bottomCapsuleBar"
+        android:layout_below="@id/dateStripScroll"
+        android:layout_marginTop="6dp"
+        android:layout_marginBottom="8dp"
+        android:background="@android:color/transparent"
+        android:divider="@android:color/transparent"
+        android:dividerHeight="0dp"
+        android:paddingHorizontal="16dp"
+        android:scrollbars="none" />
+
+    <LinearLayout
+        android:id="@+id/bottomCapsuleBar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:layout_marginHorizontal="16dp"
+        android:layout_marginBottom="14dp"
+        android:background="@drawable/bg_rounded_card"
+        android:elevation="3dp"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingStart="14dp"
+        android:paddingEnd="6dp"
+        android:paddingVertical="4dp">
+
+        <EditText
+            android:id="@+id/etTaskInput"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:background="@android:color/transparent"
+            android:hint="@string/add_task"
+            android:maxLines="2"
+            android:paddingVertical="10dp"
+            android:textColor="@color/textDark"
+            android:textColorHint="@color/textMuted"
+            android:textSize="15sp" />
+
+        <ImageButton
+            android:id="@+id/btnVoiceMic"
+            android:layout_width="36dp"
+            android:layout_height="36dp"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:contentDescription="Voice Input"
+            android:padding="6dp"
+            android:src="@drawable/ic_mic_24" />
+
+        <ImageButton
+            android:id="@+id/btnScanOcr"
+            android:layout_width="36dp"
+            android:layout_height="36dp"
+            android:layout_marginEnd="4dp"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:contentDescription="Scan or Attach Photo"
+            android:padding="6dp"
+            android:scaleType="fitCenter"
+            android:src="@android:drawable/ic_menu_camera"
+            app:tint="@color/textDark" />
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/btnAddTask"
+            android:layout_width="42dp"
+            android:layout_height="42dp"
+            android:background="@drawable/bg_rounded_card"
+            android:backgroundTint="@color/accentTerracotta"
+            android:forceDarkAllowed="false"
+            android:text="+"
+            android:textAllCaps="false"
+            android:textColor="#FFFFFF"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            tools:targetApi="q" />
+    </LinearLayout>
+</RelativeLayout>

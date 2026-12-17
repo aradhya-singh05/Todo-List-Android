@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@color/bgWarmCream"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingBottom="10dp"
+        android:text="@string/sheet_options_title"
+        android:textColor="@color/textDark"
+        android:textSize="18sp"
+        android:textStyle="bold" />
+
+    <Button
+        android:id="@+id/btnSheetExportJson"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:backgroundTint="@color/cardWhite"
+        android:text="@string/sheet_export_json"
+        android:textColor="@color/textDark" />
+
+    <Button
+        android:id="@+id/btnSheetImportJson"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:backgroundTint="@color/cardWhite"
+        android:text="@string/sheet_import_json"
+        android:textColor="@color/textDark" />
+
+    <Button
+        android:id="@+id/btnSheetClearCompleted"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:backgroundTint="@color/cardWhite"
+        android:text="@string/sheet_clear_completed"
+        android:textColor="@color/textDark" />
+
+    <Button
+        android:id="@+id/btnSheetSortTasks"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:backgroundTint="@color/cardWhite"
+        android:text="@string/sheet_sort_tasks"
+        android:textColor="@color/textDark" />
+
+    <Button
+        android:id="@+id/btnSheetShareTasks"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:backgroundTint="@color/cardWhite"
+        android:text="@string/sheet_share_tasks"
+        android:textColor="@color/textDark" />
+
+    <Button
+        android:id="@+id/btnSheetSmartSplit"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:backgroundTint="@color/cardWhite"
+        android:text="@string/sheet_smart_split"
+        android:textColor="@color/textDark" />
+
+    <Button
+        android:id="@+id/btnSheetAiAssistant"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:backgroundTint="@color/cardWhite"
+        android:text="@string/sheet_ai_assistant"
+        android:textColor="@color/textDark" />
+
+    <Button
+        android:id="@+id/btnSheetChangeTheme"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:backgroundTint="@color/cardWhite"
+        android:text="@string/sheet_change_theme"
+        android:textColor="@color/textDark" />
+
+    <Button
+        android:id="@+id/btnSheetChangeLanguage"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:backgroundTint="@color/cardWhite"
+        android:text="@string/sheet_change_language"
+        android:textColor="@color/textDark" />
+
+</LinearLayout>
